@@ -1,4 +1,4 @@
-# Simple Library — полный стек
+# Simple Library — fullstack 
 
 Monorepo: бэкенд, фронт и Docker Compose в одной папке.
 
